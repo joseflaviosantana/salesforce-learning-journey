@@ -1,29 +1,41 @@
 # Progresso da formação
 
-Este arquivo registra atividades do Trailhead e projetos com base nas informações disponíveis. Uma atividade realizada não implica que seus pontos ou sua validação tenham sido confirmados.
+Este resumo separa conclusão validada, atividade estudada e prática realizada. A descrição detalhada dos conceitos e exercícios está nos documentos vinculados.
 
 ## Trailhead
 
-| Atividade | Status | Data | Pontuação e observações |
+| Atividade | Situação | Data | Pontuação e evidência |
 |---|---|---|---|
-| Módulo Salesforce CRM | Concluído | 26/11/2026 | 700 pontos |
-| Desafio do laboratório Get Cloudy | Realizado; validação pendente | Não informada | A confirmação dos 500 pontos está pendente |
+| Módulo Salesforce CRM | Concluído; pontuação confirmada | 26/11/2026 | 700 pontos; confirmação informada pelo autor. Comprovante ou URL não arquivado neste repositório. |
+| Contas e contatos — Unidade 1: Armazenar informações sobre seus clientes | Estudada; conclusão da unidade não comprovada | Não documentada | Pontuação não documentada. |
+| Contas e contatos — Unidade 2: Entender os relacionamentos entre contas e contatos | Conteúdo estudado e questionário respondido com orientação pedagógica; conclusão final pendente | Não documentada | Pontuação final não confirmada. |
+
+Consulte [Salesforce CRM](trailhead/salesforce-crm/README.md) e [Contas e contatos](trailhead/contas-e-contatos/README.md) para os registros pedagógicos.
+
+## Perfil Trailhead observado
+
+- **Pontuação do perfil:** 1.250 pontos.
+- **Emblemas:** 2.
+- **Situação da informação:** observação do perfil relatada pelo autor; data da captura e comprovante não documentados.
+
+O total do perfil não é distribuído entre módulos ou desafios. Ele não altera a pontuação específica confirmada para Salesforce CRM.
 
 ## Projetos práticos
 
-| Projeto | Status | Registro |
+| Projeto | Situação | Registro |
 |---|---|---|
-| Laboratório Mondocorp | Realizado | Prática com os objetos padrão Account, Contact e Opportunity |
-| Laboratório Get Cloudy | Realizado | Criação do contato de exemplo Maria Clifton; validação dos 500 pontos ainda não confirmada |
+| Mondocorp | Exercício realizado | Prática informada com Account, Contact e Opportunity. [Relatório didático](projetos/mondocorp/README.md). |
+| Get Cloudy | Exercício realizado; pontuação do desafio pendente | Associação do contato de exemplo Maria Clifton à conta observada no laboratório. Os 500 pontos não foram confirmados. [Relatório didático](projetos/get-cloudy/README.md). |
 
 ## Planejado
 
-- Registrar futuras integrações com Engenharia de Dados Cloud.
-- Registrar futuras integrações com Claude Code.
-- Registrar futuras integrações com Analyst Personal Workspace (APW).
+- Confirmar no Trailhead a pontuação do desafio Get Cloudy.
+- Obter evidência da conclusão e da pontuação final de Contas e contatos.
+- Explorar futuramente integrações com Engenharia de Dados Cloud, Claude Code e Analyst Personal Workspace (APW); nenhuma foi implementada.
 
-## Como atualizar
+## Critérios de atualização
 
-- Registre datas e pontuações somente quando puderem ser confirmadas no Trailhead.
-- Mantenha atividades realizadas com validação pendente distintas das concluídas.
-- Não inclua credenciais, tokens, IDs internos da organização Salesforce ou dados reais de clientes.
+- Registrar origem, data e comprovante quando disponíveis; caso contrário, indicar que não foram documentados.
+- Não apresentar conteúdo estudado como módulo concluído.
+- Não inventar ou repartir pontuações agregadas entre atividades.
+- Não adicionar credenciais, tokens, IDs internos de organização ou dados reais de clientes.
