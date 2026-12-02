@@ -1,53 +1,77 @@
-# Laboratório Mondocorp
+# Salesforce CRM — LAB 001: Cadastro de clientes e oportunidades
 
-**Status:** exercício realizado; pontuação do laboratório não documentada.
+## Apresentação
 
-Este relatório organiza didaticamente os dados fictícios informados para o exercício. A sequência abaixo explica um modelo possível de execução, não um histórico exato de cliques: esse histórico não foi integralmente registrado.
+Este laboratório introdutório usa dados fictícios da Mondocorp para estudar como uma empresa, uma pessoa de contato e uma oportunidade comercial podem ser representadas no Salesforce. O exercício foi informado como realizado; a sequência exata de interações na interface não foi registrada.
 
 ## Objetivos de aprendizagem
 
-- Reconhecer Account, Contact e Opportunity como objetos padrão com finalidades diferentes.
-- Relacionar a empresa e a pessoa de contato.
-- Usar uma oportunidade para representar uma possibilidade de negócio sem confundi-la com uma venda concluída.
+- Diferenciar os objetos padrão Account, Contact e Opportunity.
+- Entender o contexto que cada registro fornece a uma atividade comercial.
+- Relacionar registros sem confundir uma oportunidade potencial com uma venda concluída.
 
-## Registros informados
+## Tecnologias utilizadas
 
-| Tipo de registro | Valores usados no exercício |
+- Salesforce Playground, identificado como ambiente de treinamento do exercício; o nome e a edição da organização não foram documentados.
+- Trailhead, como plataforma de aprendizagem. A conclusão do módulo Salesforce CRM está registrada separadamente em [seu relatório](../../trailhead/salesforce-crm/README.md).
+
+## Fundamentação teórica
+
+- **Account (Conta):** representa uma empresa ou organização.
+- **Contact (Contato):** representa uma pessoa relacionada a uma conta.
+- **Opportunity (Oportunidade):** representa um negócio potencial acompanhado no processo comercial.
+
+No modelo padrão, a conta dá contexto aos contatos e às oportunidades. A etapa `Value Proposition` descreve a fase registrada da oportunidade; não comprova fechamento ou receita. Consulte também [Fundamentos de CRM](../../docs/fundamentos-crm/README.md).
+
+## Atividades práticas e dados registrados
+
+Foi informado o uso dos três objetos padrão com os seguintes dados fictícios:
+
+| Registro | Campos e valores informados |
 |---|---|
 | **Account** | Name: `Mondocorp`; Industry: `Energy`; Employees: `10000` |
 | **Contact** | Name: `Shawn Corbin` |
 | **Opportunity** | Name: `Replacement gas generator`; Type: `New Customer`; Stage: `Value Proposition`; Close Date: `26/11/2026` |
 
-Não foi informado valor monetário. A data de fechamento é a data usada no campo do exercício; não comprova que o negócio foi fechado nessa data.
+O contato foi tratado no exercício como relacionado à Mondocorp. Não há registro de que Shawn tenha sido associado diretamente à oportunidade por um papel *Opportunity Contact Role*; essa ligação não é afirmada.
 
-## Como interpretar a relação entre os registros
+## Procedimentos
 
-- **Mondocorp (Account):** representa a organização e fornece contexto para a atividade comercial.
-- **Shawn Corbin (Contact):** representa a pessoa associada à conta.
-- **Replacement gas generator (Opportunity):** representa uma possibilidade comercial acompanhada na etapa `Value Proposition`.
+Os dados e objetos utilizados foram informados pelo autor. A lista a seguir é uma **reconstrução didática**, não um histórico exato de cliques:
 
-No modelo padrão, a oportunidade está relacionada a uma conta; o contato está relacionado à conta. Não há evidência registrada de que Shawn tenha sido adicionado diretamente à oportunidade por um papel de contato da oportunidade (*Opportunity Contact Role*), portanto essa associação não é afirmada aqui.
+1. Registrar a conta Mondocorp com setor Energy e 10000 funcionários.
+2. Registrar Shawn Corbin como contato da conta.
+3. Registrar a oportunidade Replacement gas generator ligada à conta, com tipo New Customer, etapa Value Proposition e data de fechamento 26/11/2026.
+4. Conferir o papel de cada objeto e a coerência das relações entre registros.
 
-## Procedimento didático reconstruído
+## Conhecimentos adquiridos
 
-1. Criar uma conta com os dados informados.
-2. Criar o contato e associá-lo à conta Mondocorp.
-3. Criar a oportunidade, associá-la à conta e registrar o tipo, a etapa e a data de fechamento informados.
-4. Conferir se os registros representam, respectivamente, uma organização, uma pessoa e uma possibilidade de negócio.
+O exercício ajuda a perceber que a conta representa a organização, o contato representa uma pessoa e a oportunidade acompanha uma possibilidade comercial. A separação facilita a leitura do contexto e evita interpretar uma etapa de vendas como resultado financeiro.
 
-Os passos explicam a relação entre os dados, mas não garantem que cada interação de interface tenha ocorrido exatamente nessa ordem.
+## Resultados verificados e marcos registrados
 
-## O que o exercício ajuda a aprender
+- Os nomes, campos e valores acima foram informados como utilizados no exercício.
+- A data é o valor do campo Close Date, não uma confirmação de que o negócio foi fechado nessa data.
+- Nenhum valor monetário, venda concluída ou pontuação do laboratório foi informado.
+- Captura de tela, URL de validação e sequência exata de cliques: **não documentadas**.
 
-A separação dos objetos evita usar um registro de empresa como se fosse uma pessoa ou tratar uma oportunidade aberta como receita realizada. Em contextos comerciais, essas relações podem apoiar consultas e acompanhamento do processo; nenhuma configuração de relatório ou resultado comercial foi informada como parte deste laboratório.
+## Dificuldades e soluções
 
-## Evidências e limites
+Não foram documentadas dificuldades nem soluções específicas para este laboratório.
 
-- A execução e os valores acima foram informados pelo autor.
-- Captura de tela, URL de conclusão, pontuação e registro integral dos cliques: **não documentados**.
-- Os nomes e valores são dados fictícios do exercício.
+## Aplicações profissionais
+
+Esse modelo pode apoiar a organização de dados de clientes e o acompanhamento do processo comercial. Na administração Salesforce, a qualidade dos campos e relações precisa ser definida conforme os requisitos da organização. Flow, SOQL, Engenharia de Dados e integrações podem ser explorados futuramente para automatizar ou analisar esses dados; não foram implementados neste exercício.
 
 ## Próximos passos
 
-- Relacionar o exercício aos conceitos do [módulo Salesforce CRM](../../trailhead/salesforce-crm/README.md).
-- Revisar a explicação de objetos e qualidade de dados em [Fundamentos de CRM](../../docs/fundamentos-crm/README.md).
+- Relacionar o exercício ao conteúdo do [módulo Salesforce CRM](../../trailhead/salesforce-crm/README.md).
+- Continuar estudando relacionamentos, relatórios e qualidade de dados em um ambiente de treinamento.
+
+## Metodologia de aprendizagem
+
+O registro parte dos conceitos dos objetos, identifica os campos informados no exercício e explica as relações em linguagem própria. A sequência operacional é marcada como reconstrução didática; resultados e limites de evidência são registrados separadamente para não confundir explicação com histórico comprovado.
+
+## Segurança e supervisão humana
+
+Os dados são fictícios. Antes de salvar registros em um ambiente de treinamento, revise objeto, campos e relações. Não use dados reais de clientes, credenciais, tokens ou IDs internos de organização. Nenhuma alteração em produção foi documentada.

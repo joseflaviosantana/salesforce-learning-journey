@@ -1,38 +1,70 @@
-# Fundamentos de CRM
+# Fundamentos de CRM e objetos padrão
 
-Este guia apresenta conceitos introdutórios usados nos estudos de Salesforce CRM. Os exemplos são didáticos; os exercícios efetivamente informados estão documentados nos relatórios [Mondocorp](../../projetos/mondocorp/README.md) e [Get Cloudy](../../projetos/get-cloudy/README.md).
+## Apresentação
 
-## O que é CRM
+Este guia autoral fornece a base conceitual para os módulos e laboratórios Salesforce documentados no repositório. As explicações não substituem a configuração prática de uma organização.
 
-CRM (*Customer Relationship Management*, ou gestão do relacionamento com clientes) é a combinação de práticas e ferramentas usadas para organizar informações e interações com clientes atuais e potenciais. Uma visão compartilhada e atualizada pode ajudar equipes a acompanhar relacionamentos e atividades comerciais.
+## Objetivos de aprendizagem
 
-Salesforce é uma plataforma de CRM em nuvem que organiza esses dados em objetos, registros e campos, além de oferecer recursos que podem ser configurados para diferentes processos. A disponibilidade e o uso de recursos dependem da edição, da configuração da organização e das permissões do usuário.
+- Explicar o papel de um CRM no acompanhamento de clientes.
+- Diferenciar Account, Contact e Opportunity.
+- Compreender relações entre registros, qualidade de dados e limites de exemplos conceituais.
 
-## Objetos padrão estudados
+## Tecnologias e escopo
 
-Um **objeto** representa um tipo de informação; um **registro** é uma ocorrência individual desse tipo.
+Os conceitos são estudados no contexto do Salesforce e do Trailhead. Os laboratórios relacionados usam o Playground de treinamento conforme informado; nome e edição da organização não estão documentados. Este guia não relata código, consultas SOQL, Flow ou integrações executados.
 
-| Objeto | O que representa | Uso comercial |
+## Fundamentação teórica
+
+**CRM** (*Customer Relationship Management*, gestão do relacionamento com clientes) combina práticas e ferramentas para organizar informações e interações com clientes atuais e potenciais. O Salesforce organiza informações em objetos, registros e campos e oferece recursos configuráveis conforme a edição, as permissões e as necessidades da organização.
+
+Um **objeto** representa uma categoria de informação; um **registro** é uma ocorrência dessa categoria.
+
+| Objeto | Representação | Contexto de uso |
 |---|---|---|
-| **Account (Conta)** | Uma empresa ou outra organização com a qual existe ou pode existir uma relação comercial | Reunir informações sobre a organização e servir de contexto para contatos e oportunidades |
-| **Contact (Contato)** | Uma pessoa relacionada a uma conta | Registrar com qual pessoa a equipe se comunica e qual é sua relação com a organização |
-| **Opportunity (Oportunidade)** | Uma possibilidade de negócio acompanhada no processo comercial | Organizar a etapa e a previsão de fechamento de um negócio potencial |
+| **Account (Conta)** | Empresa ou organização | Agrupa informações da organização e fornece contexto a contatos e oportunidades |
+| **Contact (Contato)** | Pessoa relacionada a uma conta | Identifica a pessoa com quem a equipe se relaciona |
+| **Opportunity (Oportunidade)** | Negócio potencial acompanhado no processo comercial | Registra a etapa do processo e uma data prevista de fechamento |
 
-Em um cenário comum, uma conta pode estar relacionada a vários contatos e oportunidades. O contato representa a pessoa, enquanto a oportunidade acompanha uma possibilidade comercial. Campos de relacionamento conectam registros sem tornar os dados intercambiáveis.
+Uma conta pode estar relacionada a vários contatos e oportunidades. Um contato representa uma pessoa; uma oportunidade representa uma possibilidade de negócio. Uma etapa comercial não significa que houve venda ou receita.
 
-## Por que a integridade dos dados importa
+### Outros relacionamentos estudados
 
-Registros corretos ajudam a evitar duplicidades, contatos associados à empresa errada e previsões comerciais inconsistentes. Na prática, a qualidade depende de informações atualizadas, campos preenchidos de forma coerente, regras de validação adequadas e acesso controlado. A configuração concreta dessas regras não foi documentada como parte dos laboratórios registrados aqui.
+- **Direto e indireto:** o relacionamento direto liga o contato a uma conta principal; o recurso de contatos associados a várias contas pode representar relações adicionais.
+- **Hierarquia de contas:** **Conta pai** pode organizar contas relacionadas, por exemplo, uma organização e unidades locais.
+- **Equipes de conta:** permitem organizar colaboradores associados à conta; funções e permissões dependem da configuração e dos níveis de acesso definidos.
 
-## Exemplo conceitual
+Esses três temas são conceituais nos registros atuais. A documentação não afirma que tenham sido configurados nos laboratórios.
 
-Uma conta fictícia pode representar uma empresa; seus contatos representam pessoas relacionadas a ela; oportunidades registram negócios potenciais associados ao contexto comercial. Esse modelo ajuda a consultar a relação entre organização, pessoas e atividade comercial sem afirmar que uma oportunidade foi ganha ou que houve receita.
+## Atividades práticas relacionadas
 
-Para a execução efetivamente relatada, consulte o [laboratório Mondocorp](../../projetos/mondocorp/README.md). Para o exercício de conta e contato, consulte [Get Cloudy](../../projetos/get-cloudy/README.md).
+- [Salesforce CRM — LAB 001: Cadastro de clientes e oportunidades](../../projetos/mondocorp/README.md) registra o exercício informado com Account, Contact e Opportunity.
+- [Contas e contatos — LAB 002: Organização dos relacionamentos comerciais](../../projetos/get-cloudy/README.md) registra o exercício informado com uma conta e um contato.
 
-## Continuidade dos estudos
+Os relatórios indicam quais informações foram fornecidas e identificam os procedimentos reconstruídos didaticamente; não existe um registro integral dos cliques.
 
-- [Módulo Salesforce CRM](../../trailhead/salesforce-crm/README.md)
-- [Unidades de Contas e contatos](../../trailhead/contas-e-contatos/README.md)
+## Conhecimentos adquiridos
 
-Esta documentação registra aprendizagem introdutória e não constitui certificação ou alegação de domínio profissional avançado.
+O modelo dos objetos ajuda a reconhecer que empresa, pessoa e negócio potencial são entidades diferentes e que relacionamentos preservam contexto. A importância profissional está em manter informações coerentes para equipes, consultas e acompanhamento comercial.
+
+## Resultados e limites
+
+Este documento consolida conceitos; não é, por si só, evidência de configuração prática. Regras de validação, relatórios, automações e permissões específicas não foram documentados como configurados nos laboratórios.
+
+## Dificuldades e soluções
+
+Não foram documentadas dificuldades ou soluções específicas para este guia.
+
+## Aplicações profissionais
+
+Esses conceitos podem orientar a administração de dados e decisões de modelagem. Flow, SOQL, análise de dados, Engenharia de Dados e integrações são possíveis caminhos de aplicação futura, que dependem de estudo, prática e requisitos reais; não são competências ou implementações declaradas como concluídas.
+
+## Próximos passos
+
+- Consultar o [módulo Salesforce CRM](../../trailhead/salesforce-crm/README.md) e as unidades de [Contas e contatos](../../trailhead/contas-e-contatos/README.md).
+- Praticar configurações somente em ambiente autorizado e com dados fictícios.
+- Registrar resultados verificáveis sem confundir estudo conceitual com execução.
+
+## Segurança e supervisão humana
+
+Dados de clientes exigem cuidado, qualidade e controle de acesso. Use dados fictícios em estudos; confirme ambiente e permissões antes de alterações; revise impactos com supervisão humana. Não publique dados reais, credenciais, tokens ou IDs internos.
