@@ -1,42 +1,68 @@
-# Portfólio de aprendizagem Salesforce
+# Portfólio de Aprendizagem Salesforce
 
-Este repositório documenta uma formação prática e progressiva em Salesforce. O foco é explicar conceitos, registrar laboratórios e mostrar como o conhecimento está evoluindo — não apenas listar cursos, pontos ou emblemas.
+Este repositório reúne meus estudos e projetos práticos desenvolvidos durante minha formação em Salesforce, utilizando a plataforma Trailhead e ambientes de treinamento.
 
-O material é autoral e inspirado em aprendizagem baseada em projetos, como a metodologia prática de bootcamps da DIO. Este portfólio não é material oficial da DIO ou da Salesforce, nem representa certificação ou experiência profissional avançada.
+O objetivo é documentar as atividades que realizei, os conceitos que aprendi e a aplicação prática dos conhecimentos adquiridos.
 
-## Objetivo e metodologia
+## Tecnologias utilizadas
 
-Cada estudo conecta conceitos a um exercício e registra o que foi efetivamente realizado, o resultado observado, as lacunas de evidência e os próximos passos. Quando a sequência exata de cliques não foi registrada, o procedimento é identificado como reconstrução didática. Conhecimentos futuros e exemplos conceituais não são apresentados como competências já praticadas.
+- Salesforce CRM
+- Salesforce Trailhead
+- Salesforce Playground
+- Git e GitHub
+- Markdown para documentação técnica
 
-## Ferramentas e áreas de aprendizagem
+## Laboratórios práticos
 
-- **Trailhead:** plataforma utilizada para os módulos estudados e seu acompanhamento.
-- **Salesforce Playground:** ambiente de treinamento referido nos exercícios; nome e edição da organização não estão documentados.
-- **CRM:** estudos introdutórios sobre contas, contatos, oportunidades e qualidade dos dados.
-- **Administração, automação, desenvolvimento, análise de dados e integrações:** áreas para estudos e práticas progressivas.
+### LAB 001 — Salesforce CRM: Mondocorp
 
-Flow, SOQL, Engenharia de Dados Cloud, Claude Code e Analyst Personal Workspace (APW) aparecem como possibilidades de aplicação ou estudo futuro, não como implementações concluídas neste portfólio.
+**O que fiz**
 
-## Índice de aprendizagem e laboratórios
+Realizei um exercício de gerenciamento de informações comerciais utilizando os objetos Account, Contact e Opportunity.
 
-| Trilha ou laboratório | Situação | Documentação |
-|---|---|---|
-| Salesforce CRM | Concluído; 700 pontos confirmados em 26/11/2026 | [Módulo](trailhead/salesforce-crm/README.md) · [Salesforce CRM — LAB 001: Cadastro de clientes e oportunidades](projetos/mondocorp/README.md) |
-| Contas e contatos | Unidades estudadas; conclusão e pontuação final pendentes de comprovação | [Módulo e unidades](trailhead/contas-e-contatos/README.md) · [Contas e contatos — LAB 002: Organização dos relacionamentos comerciais](projetos/get-cloudy/README.md) |
-| Fundamentos conceituais | Estudo introdutório | [Fundamentos de CRM](docs/fundamentos-crm/README.md) |
-| Índice Trailhead | Navegação dos módulos e atividades | [trailhead/README.md](trailhead/README.md) |
-| Progresso | Conquistas, observações e pendências separadas | [PROGRESSO.md](PROGRESSO.md) |
+Trabalhei com uma empresa fictícia chamada Mondocorp, o contato Shawn Corbin e a oportunidade comercial Replacement gas generator.
 
-## Conhecimentos em desenvolvimento
+**O que aprendi**
 
-Os registros atuais documentam a distinção entre Account, Contact e Opportunity, relações entre registros e a importância de manter dados coerentes. Esse é um aprendizado introdutório, que ainda requer prática em configuração, administração, automação, consultas e análise.
+- Como o Salesforce organiza empresas por meio de contas.
+- Como contatos são associados às organizações.
+- Como oportunidades representam negociações comerciais.
+- Como os relacionamentos entre registros ajudam a organizar informações.
+- Como as etapas de uma oportunidade permitem acompanhar o processo de vendas.
 
-Consulte também as áreas preparadas para [Administração Salesforce](docs/administracao/README.md), [Desenvolvimento](docs/desenvolvimento/README.md), [Automações](docs/automacoes/README.md), [Integrações](docs/integracoes/README.md) e [ideias de integrações futuras](projetos/integracoes-futuras/README.md).
+**Documentação:** [Acessar LAB 001 — Mondocorp](projetos/mondocorp/README.md)
 
-## Progresso
+### LAB 002 — Contas e contatos: Get Cloudy
 
-O módulo Salesforce CRM tem 700 pontos confirmados. O perfil Trailhead foi observado com 1.250 pontos e dois emblemas; esses valores não são distribuídos entre atividades. A validação dos 500 pontos de Get Cloudy e a conclusão integral de Contas e contatos permanecem pendentes. Veja os detalhes em [PROGRESSO.md](PROGRESSO.md).
+**O que fiz**
 
-## Segurança e integridade
+Realizei um exercício de cadastro e relacionamento de registros utilizando a conta fictícia Get Cloudy e o contato Maria Clifton.
 
-Os exemplos Mondocorp e Get Cloudy usam dados fictícios de treinamento. Antes de qualquer ação em uma organização, confirme o ambiente, revise os valores e mantenha supervisão humana; este portfólio não registra alterações em produção. Não inclua credenciais, tokens, identificadores internos da organização Salesforce nem dados reais de clientes. Não são reproduzidos textos integrais, questões ou respostas protegidas do Trailhead.
+**O que aprendi**
+
+- Como cadastrar e organizar informações de contas.
+- Como criar contatos e associá-los às respectivas contas.
+- A diferença entre contas e contatos.
+- Como funcionam conceitualmente os relacionamentos diretos e indiretos.
+- O conceito de hierarquia de contas e equipes de conta.
+
+**Documentação:** [Acessar LAB 002 — Get Cloudy](projetos/get-cloudy/README.md)
+
+## Conteúdos estudados
+
+| Conteúdo | Documentação |
+| --- | --- |
+| Fundamentos de CRM | [Acessar](docs/fundamentos-crm/README.md) |
+| Salesforce CRM | [Acessar](trailhead/salesforce-crm/README.md) |
+| Contas e contatos | [Acessar](trailhead/contas-e-contatos/README.md) |
+| Atividades Trailhead | [Acessar](trailhead/README.md) |
+
+## Metodologia de aprendizagem
+
+Cada laboratório apresenta os conceitos estudados, as atividades práticas realizadas e os procedimentos documentados — identificados como reconstrução didática quando a sequência exata não foi registrada —, além dos conhecimentos adquiridos e dos resultados disponíveis.
+
+A documentação será ampliada progressivamente conforme novos exercícios e projetos forem desenvolvidos.
+
+## Acompanhamento dos estudos
+
+[Consultar meu progresso de aprendizagem](PROGRESSO.md)
