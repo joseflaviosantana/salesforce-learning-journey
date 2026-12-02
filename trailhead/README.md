@@ -1,7 +1,19 @@
 # Trailhead
 
-Espaço para organizar anotações autorais de módulos, trilhas e desafios do Trailhead.
+Índice de anotações autorais dos estudos e exercícios realizados na plataforma Trailhead. Os documentos explicam os conceitos com palavras próprias e não reproduzem integralmente materiais, questões ou respostas da plataforma.
 
-Consulte [PROGRESSO.md](../PROGRESSO.md) para acompanhar o status e as pontuações confirmadas. Mantenha atividades realizadas com validação pendente claramente identificadas.
+## Módulos e unidades
 
-**Status:** estrutura preparada para novos registros.
+| Módulo | Conteúdo | Situação |
+|---|---|---|
+| [Salesforce CRM](salesforce-crm/README.md) | Conceitos de CRM e introdução aos objetos padrão | Concluído em 26/11/2026; 700 pontos confirmados |
+| [Contas e contatos](contas-e-contatos/README.md) | Armazenamento de clientes e relacionamentos entre contas e contatos | Unidades estudadas; conclusão e pontuação final ainda não comprovadas |
+
+## Laboratórios relacionados
+
+- [Mondocorp](../projetos/mondocorp/README.md): exercício com Account, Contact e Opportunity.
+- [Get Cloudy](../projetos/get-cloudy/README.md): exercício com conta e contato; validação dos 500 pontos pendente.
+
+## Acompanhamento
+
+Consulte [PROGRESSO.md](../PROGRESSO.md) para datas, pontuações, origem das informações e itens que ainda precisam de comprovação. A execução de um exercício e a validação de seus pontos são registradas separadamente.
