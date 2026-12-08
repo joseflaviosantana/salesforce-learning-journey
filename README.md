@@ -48,6 +48,23 @@ Realizei um exercício de cadastro e relacionamento de registros utilizando a co
 
 **Documentação:** [Acessar LAB 002 — Get Cloudy](projetos/get-cloudy/README.md)
 
+### LAB 003 — Quick Start: Build a Salesforce App
+
+**O que fiz**
+
+Criei o objeto personalizado `Waypoint`, a guia e o aplicativo Lightning `Trailblazer`; cadastrei os pontos de referência **Half Dome**, **Glacier Point** e **El Capitan**; e configurei uma ação global para criar novos Waypoints.
+
+**O que aprendi**
+
+- Como objetos personalizados, campos e registros se relacionam.
+- Como guias e aplicativos organizam a navegação no Salesforce.
+- Como ações globais e layouts tornam uma operação de criação acessível.
+- Como distinguir validações de desafios da conclusão geral do projeto.
+
+**Documentação:** [Acessar LAB 003 — Quick Start: Build a Salesforce App](projetos/lab-003-salesforce-app/README.md)
+
+Consulte também o [índice de projetos práticos](projetos/README.md).
+
 ## Conteúdos estudados
 
 | Conteúdo | Documentação |
