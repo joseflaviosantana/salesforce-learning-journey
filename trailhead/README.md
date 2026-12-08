@@ -13,6 +13,7 @@
 
 - [Mondocorp](../projetos/mondocorp/README.md): exercício com Account, Contact e Opportunity.
 - [Get Cloudy](../projetos/get-cloudy/README.md): exercício com conta e contato; validação dos 500 pontos pendente.
+- [Quick Start: Build a Salesforce App — LAB 003](../projetos/lab-003-salesforce-app/README.md): objeto personalizado, aplicativo Lightning e ação global; conclusão e três desafios de 100 pontos informados pelo autor.
 
 ## Acompanhamento
 
